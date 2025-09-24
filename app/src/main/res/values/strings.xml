@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">PetCare</string>
+    <string name="petcare_login_mascota">PetCare - Login Mascota</string>
+    <string name="edad_de_la_mascota">Edad de la mascota</string>
+    <string name="nombre_de_la_mascota">Nombre de la mascota</string>
+    <string name="continuar">Continuar</string>
+</resources>
